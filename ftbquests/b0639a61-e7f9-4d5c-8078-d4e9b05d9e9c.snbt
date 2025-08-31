@@ -1,0 +1,12 @@
+{
+	version: 1
+	uuid: "b0639a61e7f94d5c8078d4e9b05d9e9c"
+	name: "PoolloverNathan#b0639a61"
+	lock: false
+	rewards_blocked: false
+	task_progress: { }
+	started: { }
+	completed: { }
+	claimed_rewards: { }
+	player_data: { }
+}
