@@ -1,0 +1,17 @@
+{
+	id: "0cc86d39-4ce9-416f-acc8-23f59c0bc779"
+	type: "player"
+	player_name: "eizelqwq"
+	ranks: {
+		0cc86d39-4ce9-416f-acc8-23f59c0bc779: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "eizelqwq"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FF9C59"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
