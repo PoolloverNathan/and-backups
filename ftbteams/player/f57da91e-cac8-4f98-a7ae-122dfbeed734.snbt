@@ -1,0 +1,17 @@
+{
+	id: "f57da91e-cac8-4f98-a7ae-122dfbeed734"
+	type: "player"
+	player_name: "T3rraCat"
+	ranks: {
+		f57da91e-cac8-4f98-a7ae-122dfbeed734: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "T3rraCat"
+		"ftbteams:description": ""
+		"ftbteams:color": "#59FFF9"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
