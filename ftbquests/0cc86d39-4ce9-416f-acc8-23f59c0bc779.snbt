@@ -1,0 +1,22 @@
+{
+	version: 1
+	uuid: "0cc86d394ce9416facc823f59c0bc779"
+	name: "eizelqwq#0cc86d39"
+	lock: false
+	rewards_blocked: false
+	task_progress: {
+		7544A74D3C1FB67D: 1
+	}
+	started: {
+		7544A74D3C1FB67D: 1756014974138L
+		7E4FECA57B722957: 1756014974138L
+		0000000000000001: 1756014974138L
+		6E0E01C31D6911F0: 1756014974138L
+	}
+	completed: {
+		7544A74D3C1FB67D: 1756014974138L
+		6E0E01C31D6911F0: 1756014974138L
+	}
+	claimed_rewards: { }
+	player_data: { }
+}
