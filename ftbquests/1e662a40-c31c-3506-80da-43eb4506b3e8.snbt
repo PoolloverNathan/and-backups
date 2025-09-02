@@ -1,0 +1,12 @@
+{
+	version: 1
+	uuid: "1e662a40c31c350680da43eb4506b3e8"
+	name: "twentyfloria_bot#1e662a40"
+	lock: false
+	rewards_blocked: false
+	task_progress: { }
+	started: { }
+	completed: { }
+	claimed_rewards: { }
+	player_data: { }
+}
