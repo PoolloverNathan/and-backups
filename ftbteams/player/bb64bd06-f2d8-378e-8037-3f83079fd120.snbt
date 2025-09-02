@@ -1,0 +1,17 @@
+{
+	id: "bb64bd06-f2d8-378e-8037-3f83079fd120"
+	type: "player"
+	player_name: "cat1100011___bot"
+	ranks: {
+		bb64bd06-f2d8-378e-8037-3f83079fd120: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "cat1100011___bot"
+		"ftbteams:description": ""
+		"ftbteams:color": "#CD59FF"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
