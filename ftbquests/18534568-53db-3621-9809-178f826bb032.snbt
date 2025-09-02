@@ -1,0 +1,12 @@
+{
+	version: 1
+	uuid: "1853456853db36219809178f826bb032"
+	name: "dyrris_______bot#18534568"
+	lock: false
+	rewards_blocked: false
+	task_progress: { }
+	started: { }
+	completed: { }
+	claimed_rewards: { }
+	player_data: { }
+}
