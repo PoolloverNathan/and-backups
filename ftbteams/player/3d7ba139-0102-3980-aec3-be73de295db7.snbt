@@ -1,0 +1,17 @@
+{
+	id: "3d7ba139-0102-3980-aec3-be73de295db7"
+	type: "player"
+	player_name: "youriichi_pi_bot"
+	ranks: {
+		3d7ba139-0102-3980-aec3-be73de295db7: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "youriichi_pi_bot"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FF9E59"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
