@@ -1,0 +1,12 @@
+{
+	version: 1
+	uuid: "bb64bd06f2d8378e80373f83079fd120"
+	name: "cat1100011___bot#bb64bd06"
+	lock: false
+	rewards_blocked: false
+	task_progress: { }
+	started: { }
+	completed: { }
+	claimed_rewards: { }
+	player_data: { }
+}
