@@ -1,0 +1,17 @@
+{
+	id: "4e171c1b-b6c7-4f5e-a5bc-fdc15d8ce190"
+	type: "player"
+	player_name: "Youriichi_Pixel"
+	ranks: {
+		4e171c1b-b6c7-4f5e-a5bc-fdc15d8ce190: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "Youriichi_Pixel"
+		"ftbteams:description": ""
+		"ftbteams:color": "#5986FF"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
