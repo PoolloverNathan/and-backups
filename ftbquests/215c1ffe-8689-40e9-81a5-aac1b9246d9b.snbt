@@ -1,0 +1,12 @@
+{
+	version: 1
+	uuid: "215c1ffe868940e981a5aac1b9246d9b"
+	name: "notsxmmy_#215c1ffe"
+	lock: false
+	rewards_blocked: false
+	task_progress: { }
+	started: { }
+	completed: { }
+	claimed_rewards: { }
+	player_data: { }
+}
