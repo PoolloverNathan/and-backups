@@ -1,0 +1,12 @@
+{
+	version: 1
+	uuid: "4e171c1bb6c74f5ea5bcfdc15d8ce190"
+	name: "Youriichi_Pixel#4e171c1b"
+	lock: false
+	rewards_blocked: false
+	task_progress: { }
+	started: { }
+	completed: { }
+	claimed_rewards: { }
+	player_data: { }
+}
