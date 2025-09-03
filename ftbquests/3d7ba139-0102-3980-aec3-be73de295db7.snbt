@@ -1,0 +1,12 @@
+{
+	version: 1
+	uuid: "3d7ba13901023980aec3be73de295db7"
+	name: "youriichi_pi_bot#3d7ba139"
+	lock: false
+	rewards_blocked: false
+	task_progress: { }
+	started: { }
+	completed: { }
+	claimed_rewards: { }
+	player_data: { }
+}
