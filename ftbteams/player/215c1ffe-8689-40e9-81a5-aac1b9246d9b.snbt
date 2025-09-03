@@ -1,0 +1,17 @@
+{
+	id: "215c1ffe-8689-40e9-81a5-aac1b9246d9b"
+	type: "player"
+	player_name: "notsxmmy_"
+	ranks: {
+		215c1ffe-8689-40e9-81a5-aac1b9246d9b: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "notsxmmy_"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FFBF59"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
