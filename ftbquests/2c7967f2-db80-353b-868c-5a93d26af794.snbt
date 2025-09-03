@@ -1,0 +1,12 @@
+{
+	version: 1
+	uuid: "2c7967f2db80353b868c5a93d26af794"
+	name: "eclipseofmot_bot#2c7967f2"
+	lock: false
+	rewards_blocked: false
+	task_progress: { }
+	started: { }
+	completed: { }
+	claimed_rewards: { }
+	player_data: { }
+}
