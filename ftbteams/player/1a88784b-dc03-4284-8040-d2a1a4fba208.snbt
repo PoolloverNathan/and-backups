@@ -1,0 +1,17 @@
+{
+	id: "1a88784b-dc03-4284-8040-d2a1a4fba208"
+	type: "player"
+	player_name: "EclipseofMoths"
+	ranks: {
+		1a88784b-dc03-4284-8040-d2a1a4fba208: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "EclipseofMoths"
+		"ftbteams:description": ""
+		"ftbteams:color": "#59FF9A"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
