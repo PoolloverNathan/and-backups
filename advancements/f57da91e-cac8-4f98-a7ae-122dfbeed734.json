@@ -1,0 +1,753 @@
+{
+  "hexdebug:recipes/tools/evaluator": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/tools/focus_rotated": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/chest": {
+    "criteria": {
+      "has_lots_of_items": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/pride_colorizer_lesbian": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/pride_colorizer_agender": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/decorations/scroll_medium": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "ae2wtlib:recipes/wireless_universal_terminal/upgrade_crafting": {
+    "criteria": {
+      "has_wct": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/turn_table": {
+    "criteria": {
+      "has_cobblestone": "2025-09-03 20:42:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobblestone_slab": {
+    "criteria": {
+      "has_cobblestone": "2025-09-03 20:42:27 +0000"
+    },
+    "done": true
+  },
+  "botania:main/brew_pickup": {
+    "criteria": {
+      "pickup": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobblestone_stairs": {
+    "criteria": {
+      "has_cobblestone": "2025-09-03 20:42:27 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/dye_colorizer_light_blue": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/dye_colorizer_brown": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "create:water_wheel": {
+    "criteria": {
+      "0": "2025-09-03 20:40:06 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:root": {
+    "criteria": {
+      "has_charged_amethyst": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/building_blocks/amethyst_dust_packing": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/stone_sword": {
+    "criteria": {
+      "has_cobblestone": "2025-09-03 20:42:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cobblestone_wall": {
+    "criteria": {
+      "has_cobblestone": "2025-09-03 20:42:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_nugget_from_smelting": {
+    "criteria": {
+      "has_golden_sword": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/stone_axe": {
+    "criteria": {
+      "has_cobblestone": "2025-09-03 20:42:27 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/pride_colorizer_intersex": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexal:recipes/redstone/relay": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/dye_colorizer_yellow": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "ae2wtlib:recipes/wireless_pattern_encoding_terminal": {
+    "criteria": {
+      "has_wt": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/dye_colorizer_lime": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/dye_colorizer_blue": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/pride_colorizer_gay": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/building_blocks/organic_compost_from_rotten_flesh": {
+    "criteria": {
+      "has_rotten_flesh": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/pride_colorizer_transgender": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/pride_colorizer_genderfluid": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/decorations/slate": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/dye_colorizer_black": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "botania:recipes/combat/star_sword": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/dye_colorizer_magenta": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "botania:main/bauble_wear": {
+    "criteria": {
+      "code_triggered": "2025-09-03 20:40:00 +0000"
+    },
+    "done": true
+  },
+  "hexical:root": {
+    "criteria": {
+      "start_hexcasting": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/mine_stone": {
+    "criteria": {
+      "get_stone": "2025-09-03 20:42:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/furnace": {
+    "criteria": {
+      "has_cobblestone": "2025-09-03 20:42:27 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/default_colorizer": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "botania:main/terrasteel_pickup_lexicon": {
+    "criteria": {
+      "elven_lexicon": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/decorations/scroll_small": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "compressedblocks:recipes/building_blocks/shaped_c0_cobblestone": {
+    "criteria": {
+      "has_item": "2025-09-03 20:42:27 +0000"
+    },
+    "done": true
+  },
+  "ae2wtlib:recipes/wireless_universal_terminal/upgrade_pattern_encoding": {
+    "criteria": {
+      "has_wpt": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/building_blocks/amethyst_tiles": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "botania:main/flower_pickup_lexicon": {
+    "criteria": {
+      "elven_lexicon": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/pride_colorizer_plural": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/stone_shovel": {
+    "criteria": {
+      "has_cobblestone": "2025-09-03 20:42:27 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/tools/lens": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexal:recipes/freeze/freeze/blue_ice": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexal:recipes/freeze/freeze/packed_ice": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/flower_box": {
+    "criteria": {
+      "has_dirt": "2025-09-03 20:42:32 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/building_blocks/amethyst_dust_unpacking": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "botania:main/apothecary_pickup": {
+    "criteria": {
+      "elven_lexicon": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "compressedblocks:recipes/misc/shaped_crated_rotten_flesh": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "compressedblocks:recipes/misc/shaped_crated_torch": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/dye_colorizer_red": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/dye_colorizer_gray": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "botania:recipes/combat/thunder_sword": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:main/root": {
+    "criteria": {
+      "seeds": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/pride_colorizer_demigirl": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "botania:main/elf_lexicon_pickup": {
+    "criteria": {
+      "lexicon": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/pride_colorizer_genderqueer": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "botania:main/mana_pool_pickup_lexicon": {
+    "criteria": {
+      "elven_lexicon": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:savanna_plateau": "2025-09-03 20:40:04 +0000"
+    },
+    "done": false
+  },
+  "minecraft:recipes/building_blocks/cobblestone_stairs_from_cobblestone_stonecutting": {
+    "criteria": {
+      "has_cobblestone": "2025-09-03 20:42:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/stone_hoe": {
+    "criteria": {
+      "has_cobblestone": "2025-09-03 20:42:27 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/tools/trinket": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "create:root": {
+    "criteria": {
+      "0": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "ae2wtlib:recipes/wireless_universal_terminal/upgrade_pattern_access": {
+    "criteria": {
+      "has_wit": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/uuid_colorizer": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/tools/thought_knot": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/dye_colorizer_pink": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/dye_colorizer_orange": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:grant_patchi_book": {
+    "criteria": {
+      "tick": "2025-09-03 20:40:00 +0000"
+    },
+    "done": true
+  },
+  "botania:main/runic_altar_pickup": {
+    "criteria": {
+      "elven_lexicon": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexal:recipes/freeze/freeze/powder_snow_cauldron": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/campfire": {
+    "criteria": {
+      "has_coal": "2025-09-03 20:42:34 +0000"
+    },
+    "done": true
+  },
+  "compressedblocks:recipes/building_blocks/shaped_c0_dirt": {
+    "criteria": {
+      "has_item": "2025-09-03 20:42:32 +0000"
+    },
+    "done": true
+  },
+  "ae2wtlib:recipes/wireless_pattern_access_terminal": {
+    "criteria": {
+      "has_wt": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/dispenser": {
+    "criteria": {
+      "has_bow": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cobblestone_wall_from_cobblestone_stonecutting": {
+    "criteria": {
+      "has_cobblestone": "2025-09-03 20:42:27 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/tools/cypher": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/lever": {
+    "criteria": {
+      "has_cobblestone": "2025-09-03 20:42:27 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/dog_food": {
+    "criteria": {
+      "has_any_ingredient": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "mageflame:recipes/misc/mage_flame_scroll": {
+    "criteria": {
+      "has_torch": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/decorations/scroll": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/checker": {
+    "criteria": {
+      "has_cobblestone": "2025-09-03 20:42:27 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/pride_colorizer_nonbinary": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "botania:main/pure_daisy_pickup": {
+    "criteria": {
+      "elven_lexicon": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "botania:main/terrasteel_weapon_craft": {
+    "criteria": {
+      "terrablade": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/dye_colorizer_white": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/pride_colorizer_asexual": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/dye_colorizer_green": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/kill_a_mob": {
+    "criteria": {
+      "minecraft:zombie": "2025-09-03 20:40:23 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/pride_colorizer_demiboy": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "ae2wtlib:recipes/magnet_card": {
+    "criteria": {
+      "has_wct": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_nugget_from_blasting": {
+    "criteria": {
+      "has_golden_sword": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/tools/focus": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/pride_colorizer_aroace": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobblestone_slab_from_cobblestone_stonecutting": {
+    "criteria": {
+      "has_cobblestone": "2025-09-03 20:42:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/kill_all_mobs": {
+    "criteria": {
+      "minecraft:creeper": "2025-09-03 20:40:49 +0000",
+      "minecraft:zombie": "2025-09-03 20:40:23 +0000"
+    },
+    "done": false
+  },
+  "minecraft:recipes/building_blocks/stone": {
+    "criteria": {
+      "has_cobblestone": "2025-09-03 20:42:27 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/dye_colorizer_light_gray": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "ae2wtlib:recipes/wireless_universal_terminal/ce": {
+    "criteria": {
+      "has_wpt": "2025-09-03 20:39:59 +0000",
+      "has_wct": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/stone_pickaxe": {
+    "criteria": {
+      "has_cobblestone": "2025-09-03 20:42:27 +0000"
+    },
+    "done": true
+  },
+  "ae2wtlib:recipes/wireless_universal_terminal/ca": {
+    "criteria": {
+      "has_wit": "2025-09-03 20:39:59 +0000",
+      "has_wct": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/dye_colorizer_purple": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "ae2wtlib:recipes/wireless_universal_terminal/ae": {
+    "criteria": {
+      "has_wit": "2025-09-03 20:39:59 +0000",
+      "has_wpt": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/pride_colorizer_pansexual": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "mageflame:recipes/misc/lesser_revelation_scroll": {
+    "criteria": {
+      "has_torch": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/root": {
+    "criteria": {
+      "killed_something": "2025-09-03 20:40:23 +0000"
+    },
+    "done": true
+  },
+  "ae2wtlib:recipes/quantum_bridge_card": {
+    "criteria": {
+      "has_wit": "2025-09-03 20:39:59 +0000",
+      "has_wpt": "2025-09-03 20:39:59 +0000",
+      "has_wct": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/dye_colorizer_cyan": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/tools/artifact": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "mageflame:recipes/misc/winged_torch_scroll": {
+    "criteria": {
+      "has_torch": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/sconce": {
+    "criteria": {
+      "has_torch": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "lootr:root": {
+    "criteria": {
+      "always_true": "2025-09-03 20:40:00 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/pride_colorizer_aromantic": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/misc/pride_colorizer_bisexual": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/coal_block": {
+    "criteria": {
+      "has_coal": "2025-09-03 20:42:34 +0000"
+    },
+    "done": true
+  },
+  "hexdebug:recipes/tools/debugger": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "hexcasting:recipes/tools/abacus": {
+    "criteria": {
+      "has_item": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "mageflame:recipes/misc/greater_revelation_scroll": {
+    "criteria": {
+      "has_torch": "2025-09-03 20:39:59 +0000"
+    },
+    "done": true
+  },
+  "dml-refabricated:first_join": {
+    "criteria": {
+      "tick": "2025-09-03 20:40:00 +0000"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}
