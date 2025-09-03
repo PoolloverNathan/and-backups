@@ -1,0 +1,22 @@
+{
+	version: 1
+	uuid: "1a88784bdc0342848040d2a1a4fba208"
+	name: "EclipseofMoths#1a88784b"
+	lock: false
+	rewards_blocked: false
+	task_progress: {
+		457BBB5520C29878: 1
+	}
+	started: {
+		53E2AE3ACEE4690D: 1756511114164L
+		7E4FECA57B722957: 1756511114164L
+		0000000000000001: 1756511114164L
+		457BBB5520C29878: 1756511114164L
+	}
+	completed: {
+		53E2AE3ACEE4690D: 1756511114174L
+		457BBB5520C29878: 1756511114174L
+	}
+	claimed_rewards: { }
+	player_data: { }
+}
