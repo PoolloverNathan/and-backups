@@ -1,0 +1,17 @@
+{
+	id: "10cac297-3d8d-43f9-8ee9-1c3891d2a936"
+	type: "player"
+	player_name: "Someone"
+	ranks: {
+		10cac297-3d8d-43f9-8ee9-1c3891d2a936: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "Someone"
+		"ftbteams:description": ""
+		"ftbteams:color": "#E2FF59"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
