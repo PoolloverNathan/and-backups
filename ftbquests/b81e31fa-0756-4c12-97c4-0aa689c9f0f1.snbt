@@ -1,0 +1,12 @@
+{
+	version: 1
+	uuid: "b81e31fa07564c1297c40aa689c9f0f1"
+	name: "RosenTharley#b81e31fa"
+	lock: false
+	rewards_blocked: false
+	task_progress: { }
+	started: { }
+	completed: { }
+	claimed_rewards: { }
+	player_data: { }
+}
