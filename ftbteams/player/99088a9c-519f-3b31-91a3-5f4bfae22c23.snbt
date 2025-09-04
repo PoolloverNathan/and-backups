@@ -1,0 +1,17 @@
+{
+	id: "99088a9c-519f-3b31-91a3-5f4bfae22c23"
+	type: "player"
+	player_name: "poollovernat_bot"
+	ranks: {
+		99088a9c-519f-3b31-91a3-5f4bfae22c23: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "poollovernat_bot"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FF596B"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
