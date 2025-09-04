@@ -1,0 +1,16 @@
+{
+	version: 1
+	uuid: "acc130a7c08e4e92a0ed39356f07f542"
+	name: "ZackZombieYT614#acc130a7"
+	lock: false
+	rewards_blocked: false
+	task_progress: { }
+	started: { }
+	completed: { }
+	claimed_rewards: { }
+	player_data: {
+		acc130a7c08e4e92a0ed39356f07f542: {
+			chapter_pinned: 1b
+		}
+	}
+}
