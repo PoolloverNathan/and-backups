@@ -1,0 +1,17 @@
+{
+	id: "2c7967f2-db80-353b-868c-5a93d26af794"
+	type: "player"
+	player_name: "eclipseofmot_bot"
+	ranks: {
+		2c7967f2-db80-353b-868c-5a93d26af794: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "eclipseofmot_bot"
+		"ftbteams:description": ""
+		"ftbteams:color": "#D859FF"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
