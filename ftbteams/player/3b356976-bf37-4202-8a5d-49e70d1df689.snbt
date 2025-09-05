@@ -1,0 +1,17 @@
+{
+	id: "3b356976-bf37-4202-8a5d-49e70d1df689"
+	type: "player"
+	player_name: "Dyrris__"
+	ranks: {
+		3b356976-bf37-4202-8a5d-49e70d1df689: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "Dyrris__"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FF6859"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
