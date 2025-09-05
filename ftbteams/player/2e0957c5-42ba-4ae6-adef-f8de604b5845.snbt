@@ -1,0 +1,17 @@
+{
+	id: "2e0957c5-42ba-4ae6-adef-f8de604b5845"
+	type: "player"
+	player_name: "Zzephyr_"
+	ranks: {
+		2e0957c5-42ba-4ae6-adef-f8de604b5845: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "Zzephyr_"
+		"ftbteams:description": ""
+		"ftbteams:color": "#C659FF"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
