@@ -1,0 +1,1234 @@
+Gzip
+Compound ""
+	List "evocation_hex" End 0
+	Compound "Brain"
+		Compound "memories"
+			End
+		End
+	Int "HurtByTimestamp" 6569
+	Compound "arch_lamp"
+		Compound "rotation"
+			Double "x" 0
+			Double "y" 0
+			Double "z" 0
+			End
+		Compound "position"
+			Double "x" 0
+			Double "y" 0
+			Double "z" 0
+			End
+		Compound "velocity"
+			Double "x" 0
+			Double "y" 0
+			Double "z" 0
+			End
+		Compound "storage"
+			End
+		Long "time" 0
+		End
+	List "LeashingEntities" End 0
+	Short "SleepTimer" 10
+	Compound "Inventorio"
+		List "ToolBelt" End 0
+		Int "SelectedUtilitySlot" 0
+		List "UtilityBelt" End 0
+		List "DeepPockets" End 0
+		End
+	Byte "SpawnForced" 0
+	List "Attributes" Compound 17
+			Double "Base" 0
+			String "Name" "additionalentityattributes:dig_speed"
+			End
+			Double "Base" 0
+			String "Name" "minecraft:generic.armor"
+			End
+			Double "Base" 0
+			String "Name" "reach-entity-attributes:reach"
+			End
+			Double "Base" 0
+			String "Name" "additionalentityattributes:magic_protection"
+			End
+			Double "Base" 0
+			String "Name" "estrogen:show_boobs"
+			End
+			Double "Base" 4
+			String "Name" "minecraft:generic.attack_speed"
+			End
+			Double "Base" 0
+			String "Name" "porting_lib:step_height_addition"
+			End
+			Double "Base" 0.08
+			String "Name" "porting_lib:entity_gravity"
+			End
+			Double "Base" 1
+			String "Name" "minecraft:generic.attack_damage"
+			End
+			Double "Base" 0
+			String "Name" "minecraft:generic.luck"
+			End
+			Double "Base" 1
+			String "Name" "porting_lib:swim_speed"
+			End
+			Double "Base" -1
+			String "Name" "estrogen:boob_growing_start_time"
+			End
+			Double "Base" 0.10000000149011612
+			String "Name" "minecraft:generic.movement_speed"
+			End
+			Double "Base" 0.019999999552965164
+			String "Name" "additionalentityattributes:water_speed"
+			End
+			Double "Base" 0
+			String "Name" "estrogen:boob_initial_size"
+			End
+			Double "Base" 0
+			String "Name" "stepheightentityattribute:stepheight"
+			End
+			Double "Base" 20
+			String "Name" "minecraft:generic.max_health"
+			End
+	Byte "Invulnerable" 0
+	Compound "faux-custom-entity-data:custom"
+		Compound "faux-custom-entity-data:persistent"
+			End
+		End
+	Float "AbsorptionAmount" 0
+	Compound "abilities"
+		Byte "invulnerable" 0
+		Byte "mayfly" 0
+		Byte "instabuild" 0
+		Float "walkSpeed" 0.1
+		Byte "mayBuild" 1
+		Byte "flying" 0
+		Float "flySpeed" 0.05
+		End
+	Float "FallDistance" 0
+	Compound "recipeBook"
+		List "recipes" End 0
+		Byte "isFarmersDelightCookingFilteringCraftable" 0
+		Byte "isBlastingFurnaceFilteringCraftable" 0
+		Byte "isSmokerGuiOpen" 0
+		Byte "isFilteringCraftable" 0
+		Byte "isFarmersDelightCookingGuiOpen" 0
+		List "toBeDisplayed" End 0
+		Byte "isFurnaceGuiOpen" 0
+		Byte "isGuiOpen" 0
+		Byte "isFurnaceFilteringCraftable" 0
+		Byte "isBlastingFurnaceGuiOpen" 0
+		Byte "isSmokerFilteringCraftable" 0
+		End
+	Compound "BlockMorph"
+		Compound "BlockState"
+			String "Name" "minecraft:air"
+			End
+		Byte "MultiBlock" 0
+		End
+	Int "XpTotal" 0
+	IntArray "UUID" 4
+		76938101
+		-1269937170
+		-2142863400
+		1901642267
+	List "Tags" String 1
+		"estrogen_first_join"
+	Compound "nucleus:facets"
+		Compound "miapi:stun_current_health"
+			Float "miapi:stun_current_health" 20
+			End
+		Compound "miapi:shielding_armor"
+			Float "miapi:shielding_armor_current" 0
+			End
+		Compound "nucleus:entity_pose"
+			String "pose" "none"
+			Long "updateTime" -100
+			String "usedHand" "main"
+			End
+		End
+	List "playerabilitylib:abilities" Compound 5
+			List "ability_sources" End 0
+			String "ability_id" "minecraft:mayfly"
+			End
+			List "ability_sources" End 0
+			String "ability_id" "minecraft:instabuild"
+			End
+			List "ability_sources" End 0
+			String "ability_id" "minecraft:maynotbuild"
+			End
+			List "ability_sources" End 0
+			String "ability_id" "minecraft:flying"
+			End
+			List "ability_sources" End 0
+			String "ability_id" "minecraft:invulnerable"
+			End
+	Int "SpawnY" 120
+	Int "SpawnZ" -381
+	Int "SpawnX" -238
+	Short "Air" 300
+	Float "SpawnAngle" 64.9613
+	Compound "cassettes"
+		Compound "hexes"
+			End
+		Int "owned" 0
+		End
+	Compound "warden_spawn_tracker"
+		Int "warning_level" 0
+		Int "ticks_since_last_warning" 1615
+		Int "cooldown_ticks" 0
+		End
+	Compound "switchy:presets"
+		String "current" "default"
+		Compound "moduleConfigs"
+			End
+		List "disabled" String 2
+			"switchy_teleport:last_location"
+			"switchy_teleport:spawn_point"
+		Compound "list"
+			Compound "default"
+				Compound "switchy:pehkui"
+					Float "pehkui:width" 1
+					Float "pehkui:height" 1
+					Float "pehkui:model_height" 1
+					Float "pehkui:model_width" 1
+					End
+				Compound "switchy:apoli"
+					List "PowerData" Compound 65
+							Long "Data" 15107636
+							String "PowerType" "avali:glowing_cooldown"
+							End
+							Long "Data" 0
+							String "PowerType" "pooltoy-origin:main/synthetic_regen_sealing"
+							End
+							Byte "Data" 0
+							String "PowerType" "pooltoy-origin:main/sharp_vulnerability_collision_hazards_10"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/sharp_vulnerability"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/disable_consumption"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "origins:like_water"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/float_walk_on_fluid"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/disable_hunger_disable_hunger"
+							End
+							Byte "Data" 0
+							String "PowerType" "avali:glowing_activate_self_destruct"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/blunt_immunity"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/lightweight_sneak_jump"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/lightweight_slow_fall"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/actor_synthetic_regen_rubber_patch"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:aquatic/aquatic_overwrite"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "origins:aqua_affinity_ungrounded"
+							End
+							Byte "Data" 1
+							String "PowerType" "pooltoy-origin:main/dimension_scale_overworld"
+							End
+							Long "Data" 0
+							String "PowerType" "pooltoy-origin:main/sharp_vulnerability_sharp_attack_4"
+							End
+							Byte "Data" 0
+							String "PowerType" "pooltoy-origin:main/float_disable_suffocation"
+							End
+							Long "Data" 15069396
+							String "PowerType" "pooltoy-origin:main/sharp_vulnerability_sharp_attack_2"
+							End
+							Byte "Data" 0
+							String "PowerType" "avali:glowing_get_rid_of_power"
+							End
+							Long "Data" 0
+							String "PowerType" "pooltoy-origin:main/sharp_vulnerability_sharp_attack_1"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "origins:conduit_power_on_land"
+							End
+							Long "Data" 0
+							String "PowerType" "juknight:soul_cream_use"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/dimension_scale"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/dimension_scale_insta_apply"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/actor_synthetic_regen_ducttape"
+							End
+							Byte "Data" 0
+							String "PowerType" "pooltoy-origin:main/sharp_vulnerability_collision_hazards_1"
+							End
+							Byte "Data" 1
+							String "PowerType" "avali:glowing_toggle"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/float"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/fragile"
+							End
+							Long "Data" 15070965
+							String "PowerType" "pooltoy-origin:main/sharp_vulnerability_sharp_attack_8"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "origins:aqua_affinity_underwater"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/pooltoy_sounds_movement_step"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/blunt_immunity_blunt"
+							End
+							Byte "Data" 0
+							String "PowerType" "pooltoy-origin:main/float_surface_level"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/synthetic_regen"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/lightweight"
+							End
+							Byte "Data" 1
+							String "PowerType" "pooltoy-origin:main/squish_toggle"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/squishy_arms"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/disable_hunger"
+							End
+							Long "Data" 0
+							String "PowerType" "pooltoy-origin:main/synthetic_regen_rubber_patch"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/disable_hunger_replace_icons"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "origins:aqua_affinity"
+							End
+							Byte "Data" 0
+							String "PowerType" "pooltoy-origin:main/squish_squish"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/actor_synthetic_regen_air_pump"
+							End
+							Long "Data" 0
+							String "PowerType" "pooltoy-origin:main/sharp_vulnerability_sharp_attack_10"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/pooltoy_sounds"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/explosion_puncture"
+							End
+							Byte "Data" 0
+							String "PowerType" "pooltoy-origin:main/squish_actionbar"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/lightweight_increased_speed"
+							End
+							Long "Data" 15100751
+							String "PowerType" "pooltoy-origin:main/synthetic_regen_toggle_deflate"
+							End
+							Byte "Data" 0
+							String "PowerType" "avali:glowing_activte_power"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/blunt_immunity_empty_sneak"
+							End
+							Byte "Data" 0
+							String "PowerType" "pooltoy-origin:main/dimension_scale_the_nether"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "origins:swim_speed"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/effect_immunity"
+							End
+							Byte "Data" 0
+							String "PowerType" "origins:water_vision"
+							End
+							Byte "Data" 1
+							String "PowerType" "pooltoy-origin:main/pooltoy_sounds_toggle"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/squish"
+							End
+							Long "Data" 0
+							String "PowerType" "pooltoy-origin:main/synthetic_regen_air_pump"
+							End
+							Byte "Data" 0
+							String "PowerType" "pooltoy-origin:main/dimension_scale_the_end"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:aquatic/aquatic_on_surface"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/synthetic_regen_no_regen"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "pooltoy-origin:main/actor_synthetic_regen"
+							End
+							Compound "Data"
+								End
+							String "PowerType" "avali:glowing"
+							End
+					End
+				Compound "switchy:origins"
+					List "OriginLayers" Compound 8
+							String "Origin" "pooltoy-origin:aquatic"
+							String "Layer" "pooltoy-origin:pooltoy_subtype"
+							End
+							String "Origin" "origins:empty"
+							String "Layer" "create_automaton:extras"
+							End
+							String "Origin" "origins:empty"
+							String "Layer" "create_automaton:copper"
+							End
+							String "Origin" "origins:empty"
+							String "Layer" "create_automaton:brass"
+							End
+							String "Origin" "ensculked:pactless"
+							String "Layer" "ensculked:pact"
+							End
+							String "Origin" "gum:stage4"
+							String "Layer" "origins:gummyfication"
+							End
+							String "Origin" "origins:empty"
+							String "Layer" "create_automaton:andesite"
+							End
+							String "Origin" "pooltoy-origin:pooltoy"
+							String "Layer" "origins:origin"
+							End
+					End
+				Compound "switchy:styled_nicknames"
+					End
+				Compound "switchy:hexcasting"
+					Compound "hexcasting:favored_pigment"
+						Compound "pigment"
+							IntArray "owner" 4
+								0
+								0
+								0
+								0
+							Compound "stack"
+								String "id" "hexcasting:default_colorizer"
+								Byte "Count" 1
+								End
+							End
+						End
+					End
+				End
+			End
+		List "enabled" String 5
+			"switchy:styled_nicknames"
+			"switchy:hexcasting"
+			"switchy:origins"
+			"switchy:apoli"
+			"switchy:pehkui"
+		End
+	Int "Score" 0
+	List "Pos" Double 3
+		-237.30000001192093
+		120
+		-382.6937638980668
+	Float "XpP" 0
+	List "EnderItems" End 0
+	Compound "CarryOnData"
+		Byte "keyPressed" 0
+		Int "tick" 0
+		String "type" "INVALID"
+		Int "selected" 2
+		End
+	Int "DataVersion" 3465
+	Short "HurtTime" 0
+	Int "SelectedItemSlot" 2
+	List "Inventory" End 0
+	Compound "LastDeathLocation"
+		IntArray "pos" 3
+			-238
+			120
+			-384
+		String "dimension" "minecraft:overworld"
+		End
+	Int "foodTickTimer" 0
+	Compound "ForgeData"
+		End
+	Compound "FluxData"
+		Int "wirelessMode" 0
+		Int "wirelessNetwork" 0
+		Byte "superAdmin" 0
+		End
+	List "LeashedByEntities" End 0
+	Byte "FallFlying" 0
+	Compound "cardinal_components"
+		Compound "botania:kept_items"
+			List "stacks" End 0
+			End
+		Compound "hexcasting:altiora"
+			Byte "allowed" 0
+			End
+		Compound "apoli:powers"
+			List "Powers" Compound 65
+					String "Type" "avali:glowing_cooldown"
+					Long "Data" 15107636
+					List "Sources" String 1
+						"apoli:command"
+					End
+					String "Type" "pooltoy-origin:main/synthetic_regen_sealing"
+					Long "Data" 0
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/sharp_vulnerability_collision_hazards_10"
+					Byte "Data" 0
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/sharp_vulnerability"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/disable_consumption"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "origins:like_water"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:aquatic"
+					End
+					String "Type" "pooltoy-origin:main/float_walk_on_fluid"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/disable_hunger_disable_hunger"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "avali:glowing_activate_self_destruct"
+					Byte "Data" 0
+					List "Sources" String 1
+						"apoli:command"
+					End
+					String "Type" "pooltoy-origin:main/blunt_immunity"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/lightweight_sneak_jump"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/lightweight_slow_fall"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/actor_synthetic_regen_rubber_patch"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:aquatic/aquatic_overwrite"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:aquatic"
+					End
+					String "Type" "origins:aqua_affinity_ungrounded"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:aquatic"
+					End
+					String "Type" "pooltoy-origin:main/dimension_scale_overworld"
+					Byte "Data" 1
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/sharp_vulnerability_sharp_attack_4"
+					Long "Data" 0
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/float_disable_suffocation"
+					Byte "Data" 0
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/sharp_vulnerability_sharp_attack_2"
+					Long "Data" 15069396
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "avali:glowing_get_rid_of_power"
+					Byte "Data" 0
+					List "Sources" String 1
+						"apoli:command"
+					End
+					String "Type" "pooltoy-origin:main/sharp_vulnerability_sharp_attack_1"
+					Long "Data" 0
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "origins:conduit_power_on_land"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:aquatic"
+					End
+					String "Type" "juknight:soul_cream_use"
+					Long "Data" 0
+					List "Sources" String 1
+						"apoli:global"
+					End
+					String "Type" "pooltoy-origin:main/dimension_scale"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/dimension_scale_insta_apply"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/actor_synthetic_regen_ducttape"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/sharp_vulnerability_collision_hazards_1"
+					Byte "Data" 0
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "avali:glowing_toggle"
+					Byte "Data" 1
+					List "Sources" String 1
+						"apoli:command"
+					End
+					String "Type" "pooltoy-origin:main/float"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/fragile"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/sharp_vulnerability_sharp_attack_8"
+					Long "Data" 15070965
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "origins:aqua_affinity_underwater"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:aquatic"
+					End
+					String "Type" "pooltoy-origin:main/pooltoy_sounds_movement_step"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/blunt_immunity_blunt"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/float_surface_level"
+					Byte "Data" 0
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/synthetic_regen"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/lightweight"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/squish_toggle"
+					Byte "Data" 1
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/squishy_arms"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/disable_hunger"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/synthetic_regen_rubber_patch"
+					Long "Data" 0
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/disable_hunger_replace_icons"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "origins:aqua_affinity"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:aquatic"
+					End
+					String "Type" "pooltoy-origin:main/squish_squish"
+					Byte "Data" 0
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/actor_synthetic_regen_air_pump"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/sharp_vulnerability_sharp_attack_10"
+					Long "Data" 0
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/pooltoy_sounds"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/explosion_puncture"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/squish_actionbar"
+					Byte "Data" 0
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/lightweight_increased_speed"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/synthetic_regen_toggle_deflate"
+					Long "Data" 15100751
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "avali:glowing_activte_power"
+					Byte "Data" 0
+					List "Sources" String 1
+						"apoli:command"
+					End
+					String "Type" "pooltoy-origin:main/blunt_immunity_empty_sneak"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/dimension_scale_the_nether"
+					Byte "Data" 0
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "origins:swim_speed"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:aquatic"
+					End
+					String "Type" "pooltoy-origin:main/effect_immunity"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "origins:water_vision"
+					Byte "Data" 0
+					List "Sources" String 1
+						"pooltoy-origin:aquatic"
+					End
+					String "Type" "pooltoy-origin:main/pooltoy_sounds_toggle"
+					Byte "Data" 1
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/squish"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/synthetic_regen_air_pump"
+					Long "Data" 0
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/dimension_scale_the_end"
+					Byte "Data" 0
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:aquatic/aquatic_on_surface"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:aquatic"
+					End
+					String "Type" "pooltoy-origin:main/synthetic_regen_no_regen"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "pooltoy-origin:main/actor_synthetic_regen"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"pooltoy-origin:pooltoy"
+					End
+					String "Type" "avali:glowing"
+					Compound "Data"
+						End
+					List "Sources" String 1
+						"apoli:command"
+					End
+			End
+		Compound "hexcasting:harness"
+			Compound "harness"
+				End
+			End
+		Compound "gravity_changer:gravity_data"
+			String "currentGravityDirection" "down"
+			Double "baseGravityStrength" 1
+			Double "currentGravityStrength" 1
+			String "baseGravityDirection" "down"
+			End
+		Compound "hexcasting:favored_pigment"
+			Compound "pigment"
+				IntArray "owner" 4
+					0
+					0
+					0
+					0
+				Compound "stack"
+					String "id" "hexcasting:default_colorizer"
+					Byte "Count" 1
+					End
+				End
+			End
+		Compound "tardis_refined:tardis_player_info"
+			Compound "TardisPlayerPos"
+				String "name" ""
+				Long "position" 0
+				String "dimension" "minecraft:overworld"
+				Int "direction" 2
+				End
+			Float "PlayerPreviousRot" 0
+			Float "PlayerPreviousYaw" 0
+			Byte "RenderVortex" 0
+			End
+		Compound "hexal:player_linkstore"
+			Compound "hexal:transmitting_to"
+				End
+			Compound "hexal:linkable_holder"
+				List "render_linked" End 0
+				List "received" End 0
+				List "linked" End 0
+				End
+			End
+		Compound "polymorph:player_recipe_data"
+			Compound "Data"
+				End
+			End
+		Compound "hexodus:hexodus"
+			Int "duration" 0
+			Double "strength" 1
+			Int "x" 0
+			Int "y" -1
+			Int "z" 0
+			End
+		Compound "origins:origin"
+			List "OriginLayers" Compound 8
+					String "Origin" "pooltoy-origin:aquatic"
+					String "Layer" "pooltoy-origin:pooltoy_subtype"
+					End
+					String "Origin" "origins:empty"
+					String "Layer" "create_automaton:extras"
+					End
+					String "Origin" "origins:empty"
+					String "Layer" "create_automaton:copper"
+					End
+					String "Origin" "origins:empty"
+					String "Layer" "create_automaton:brass"
+					End
+					String "Origin" "ensculked:pactless"
+					String "Layer" "ensculked:pact"
+					End
+					String "Origin" "gum:stage4"
+					String "Layer" "origins:gummyfication"
+					End
+					String "Origin" "origins:empty"
+					String "Layer" "create_automaton:andesite"
+					End
+					String "Origin" "pooltoy-origin:pooltoy"
+					String "Layer" "origins:origin"
+					End
+			Byte "HadOriginBefore" 1
+			End
+		Compound "stars:innate_curses"
+			List "InnateCurses" End 0
+			End
+		Compound "hexcasting:sentinel"
+			Byte "has_sentinel" 0
+			End
+		Compound "hexcasting:patterns"
+			List "patterns" End 0
+			End
+		Compound "trinkets:trinkets"
+			Compound "head"
+				Compound "face"
+					Compound "Metadata"
+						End
+					List "Items" Compound 1
+							String "id" "minecraft:air"
+							Byte "Count" 1
+							Compound "tag"
+								Byte "Charged" 0
+								End
+							End
+					End
+				Compound "hat"
+					Compound "Metadata"
+						End
+					List "Items" Compound 1
+							String "id" "minecraft:air"
+							Byte "Count" 1
+							Compound "tag"
+								Byte "Charged" 0
+								End
+							End
+					End
+				End
+			Compound "feet"
+				Compound "shoes"
+					Compound "Metadata"
+						End
+					List "Items" Compound 1
+							String "id" "minecraft:air"
+							Byte "Count" 1
+							Compound "tag"
+								Byte "Charged" 0
+								End
+							End
+					End
+				End
+			Compound "chest"
+				Compound "back"
+					Compound "Metadata"
+						End
+					List "Items" Compound 1
+							String "id" "minecraft:air"
+							Byte "Count" 1
+							Compound "tag"
+								Byte "Charged" 0
+								End
+							End
+					End
+				Compound "necklace"
+					Compound "Metadata"
+						End
+					List "Items" Compound 1
+							String "id" "minecraft:air"
+							Byte "Count" 1
+							Compound "tag"
+								Byte "Charged" 0
+								End
+							End
+					End
+				Compound "cape"
+					Compound "Metadata"
+						End
+					List "Items" Compound 1
+							String "id" "minecraft:air"
+							Byte "Count" 1
+							Compound "tag"
+								Byte "Charged" 0
+								End
+							End
+					End
+				End
+			Compound "legs"
+				Compound "thighs"
+					Compound "Metadata"
+						End
+					List "Items" Compound 1
+							String "id" "minecraft:air"
+							Byte "Count" 1
+							Compound "tag"
+								Byte "Charged" 0
+								End
+							End
+					End
+				Compound "belt"
+					Compound "Metadata"
+						End
+					List "Items" Compound 1
+							String "id" "minecraft:air"
+							Byte "Count" 1
+							Compound "tag"
+								Byte "Charged" 0
+								End
+							End
+					End
+				Compound "quiver"
+					Compound "Metadata"
+						End
+					List "Items" Compound 1
+							String "id" "minecraft:air"
+							Byte "Count" 1
+							Compound "tag"
+								Byte "Charged" 0
+								End
+							End
+					End
+				Compound "key"
+					Compound "Metadata"
+						End
+					List "Items" Compound 1
+							String "id" "minecraft:air"
+							Byte "Count" 1
+							Compound "tag"
+								Byte "Charged" 0
+								End
+							End
+					End
+				End
+			Compound "offhand"
+				Compound "ring"
+					Compound "Metadata"
+						End
+					List "Items" Compound 1
+							String "id" "minecraft:air"
+							Byte "Count" 1
+							Compound "tag"
+								Byte "Charged" 0
+								End
+							End
+					End
+				Compound "glove"
+					Compound "Metadata"
+						End
+					List "Items" Compound 1
+							String "id" "minecraft:air"
+							Byte "Count" 1
+							Compound "tag"
+								Byte "Charged" 0
+								End
+							End
+					End
+				End
+			Compound "hand"
+				Compound "ring"
+					Compound "Metadata"
+						End
+					List "Items" Compound 1
+							String "id" "minecraft:air"
+							Byte "Count" 1
+							Compound "tag"
+								Byte "Charged" 0
+								End
+							End
+					End
+				Compound "glove"
+					Compound "Metadata"
+						End
+					List "Items" Compound 1
+							String "id" "minecraft:air"
+							Byte "Count" 1
+							Compound "tag"
+								Byte "Charged" 0
+								End
+							End
+					End
+				End
+			End
+		Compound "pickyourpoison:numbnessdamage"
+			Byte "FromLicking" 0
+			Float "DamageAccumulated" 0
+			End
+		Compound "hexal:wisp_casting_manager"
+			Compound "hexal:manager"
+				List "cast_list" End 0
+				End
+			End
+		Compound "trinkhide:hidden_trinkets"
+			List "HiddenSlots" End 0
+			End
+		Compound "arsenal:back_weapon"
+			Byte "holdingBackWeapon" 0
+			Compound "backWeapon"
+				String "id" "minecraft:air"
+				Byte "Count" 1
+				Compound "tag"
+					Byte "Charged" 0
+					End
+				End
+			End
+		Compound "artifacts:swim_data"
+			Byte "HasTouchedWater" 0
+			Byte "ShouldSwim" 0
+			Int "SwimTime" 0
+			End
+		Compound "hexcasting:flight"
+			Byte "allowed" 0
+			End
+		Compound "stars:info"
+			Byte "SettlerActive" 0
+			End
+		End
+	Int "PortalCooldown" 0
+	Short "DeathTime" 20
+	Int "XpSeed" 1764340926
+	Byte "IsArtificial" 0
+	Int "playerGameType" 0
+	Compound "wristpocket"
+		String "id" "minecraft:air"
+		Byte "Count" 0
+		End
+	String "SpawnDimension" "minecraft:overworld"
+	Compound "BalmData"
+		End
+	List "lesser_sentinels" Compound 1
+			List "positional" End 0
+			String "dimension" "minecraft:overworld"
+			End
+	Byte "seenCredits" 0
+	List "Motion" Double 3
+		0
+		-0.04900000095367432
+		0
+	Float "Health" 0
+	Float "foodSaturationLevel" 5
+	List "Shells" End 0
+	Byte "OnGround" 0
+	String "Dimension" "minecraft:overworld"
+	Compound "icons"
+		List "icons" End 0
+		End
+	List "Rotation" Float 2
+		47.11133
+		17.699665
+	Int "XpLevel" 0
+	Compound "media_log"
+		List "stack" End 0
+		List "patterns" End 0
+		String "mishap" "{\"text\":\"\"}"
+		End
+	Short "Fire" -20
+	Int "foodLevel" 20
+	Float "foodExhaustionLevel" 0
+	List "ActiveEffects" Compound 1
+			Compound "nucleus:facets"
+				End
+			Byte "Ambient" 1
+			Byte "ShowIcon" 1
+			Byte "ShowParticles" 0
+			Int "Duration" -1
+			Int "Id" 73
+			Byte "Amplifier" 1
+			End
+	End
+End
