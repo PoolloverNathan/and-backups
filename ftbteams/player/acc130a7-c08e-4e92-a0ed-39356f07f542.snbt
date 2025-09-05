@@ -1,0 +1,17 @@
+{
+	id: "acc130a7-c08e-4e92-a0ed-39356f07f542"
+	type: "player"
+	player_name: "ZackZombieYT614"
+	ranks: {
+		acc130a7-c08e-4e92-a0ed-39356f07f542: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "ZackZombieYT614"
+		"ftbteams:description": ""
+		"ftbteams:color": "#7559FF"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
