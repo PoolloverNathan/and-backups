@@ -1,0 +1,17 @@
+{
+	id: "18534568-53db-3621-9809-178f826bb032"
+	type: "player"
+	player_name: "dyrris_______bot"
+	ranks: {
+		18534568-53db-3621-9809-178f826bb032: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "dyrris_______bot"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FF59ED"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
