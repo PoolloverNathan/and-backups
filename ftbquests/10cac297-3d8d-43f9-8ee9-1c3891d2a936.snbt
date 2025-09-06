@@ -1,0 +1,12 @@
+{
+	version: 1
+	uuid: "10cac2973d8d43f98ee91c3891d2a936"
+	name: "Someone#10cac297"
+	lock: false
+	rewards_blocked: false
+	task_progress: { }
+	started: { }
+	completed: { }
+	claimed_rewards: { }
+	player_data: { }
+}
