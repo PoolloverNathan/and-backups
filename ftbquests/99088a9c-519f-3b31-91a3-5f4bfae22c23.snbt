@@ -1,0 +1,12 @@
+{
+	version: 1
+	uuid: "99088a9c519f3b3191a35f4bfae22c23"
+	name: "poollovernat_bot#99088a9c"
+	lock: false
+	rewards_blocked: false
+	task_progress: { }
+	started: { }
+	completed: { }
+	claimed_rewards: { }
+	player_data: { }
+}
