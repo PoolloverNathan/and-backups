@@ -1,0 +1,17 @@
+{
+	id: "b81e31fa-0756-4c12-97c4-0aa689c9f0f1"
+	type: "player"
+	player_name: "RosenTharley"
+	ranks: {
+		b81e31fa-0756-4c12-97c4-0aa689c9f0f1: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "RosenTharley"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FFB259"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
