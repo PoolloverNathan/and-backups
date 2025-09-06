@@ -1,0 +1,17 @@
+{
+	id: "1e662a40-c31c-3506-80da-43eb4506b3e8"
+	type: "player"
+	player_name: "twentyfloria_bot"
+	ranks: {
+		1e662a40-c31c-3506-80da-43eb4506b3e8: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "twentyfloria_bot"
+		"ftbteams:description": ""
+		"ftbteams:color": "#B4FF59"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
