@@ -1,0 +1,22 @@
+{
+	version: 1
+	uuid: "b0639a61e7f94d5c8078d4e9b05d9e9c"
+	name: "PoolloverNathan#b0639a61"
+	lock: false
+	rewards_blocked: false
+	task_progress: {
+		057F8DF4BFDB1116: 1
+	}
+	started: {
+		057F8DF4BFDB1116: 1756618873188L
+		03847F06B764F627: 1756618873188L
+		0000000000000001: 1756618873188L
+		76B6687AEED51374: 1756618873188L
+	}
+	completed: {
+		057F8DF4BFDB1116: 1756618873195L
+		03847F06B764F627: 1756618873195L
+	}
+	claimed_rewards: { }
+	player_data: { }
+}
